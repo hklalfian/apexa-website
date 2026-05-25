@@ -64,7 +64,7 @@ export default function SpatialSection() {
         >
           <span style={{ width: '40px', height: '1px', background: 'var(--red)' }} />
           <span style={{ fontSize: '11px', letterSpacing: '0.22em', color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase' }}>
-            04 — Spatial Viewing Technology
+            05 — Spatial Viewing Technology
           </span>
         </motion.div>
 

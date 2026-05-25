@@ -142,7 +142,7 @@ export default function Footer() {
           gap: '16px',
         }}>
           <span style={{ fontSize: '12px', color: 'rgba(255,255,255,0.2)', fontWeight: 300 }}>
-            © 2025 APEXA. All rights reserved.
+            © 2026 APEXA. All rights reserved.
           </span>
           <div style={{ display: 'flex', gap: '28px' }}>
             {['Privacy Policy', 'Terms of Service', 'Cookie Policy'].map(link => (

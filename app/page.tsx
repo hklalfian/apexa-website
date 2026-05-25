@@ -4,6 +4,7 @@ import SmoothScroll from '@/components/layout/SmoothScroll';
 import Nav from '@/components/layout/Nav';
 import Footer from '@/components/layout/Footer';
 import HeroSection from '@/components/sections/HeroSection';
+import VRJourneySection from '@/components/sections/VRJourneySection';
 import PresenceSection from '@/components/sections/PresenceSection';
 import ImmersionSection from '@/components/sections/ImmersionSection';
 import SpatialSection from '@/components/sections/SpatialSection';
@@ -19,6 +20,7 @@ export default function Home() {
       <Nav />
       <main>
         <HeroSection />
+        <VRJourneySection />
         <PresenceSection />
         <ImmersionSection />
         <SpatialSection />

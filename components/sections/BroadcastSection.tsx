@@ -29,7 +29,7 @@ export default function BroadcastSection() {
         >
           <span style={{ width: '40px', height: '1px', background: 'var(--red)' }} />
           <span style={{ fontSize: '11px', letterSpacing: '0.22em', color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase' }}>
-            05 — The Evolution of Broadcasting
+            06 — The Evolution of Broadcasting
           </span>
         </motion.div>
 

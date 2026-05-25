@@ -67,7 +67,7 @@ export default function FutureSection() {
         >
           <span style={{ width: '40px', height: '1px', background: 'var(--red)' }} />
           <span style={{ fontSize: '11px', letterSpacing: '0.22em', color: 'rgba(255,255,255,0.35)', textTransform: 'uppercase' }}>
-            07 — Global Expansion
+            08 — Global Expansion
           </span>
         </motion.div>
 
